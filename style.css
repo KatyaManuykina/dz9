@@ -1,0 +1,21 @@
+body{
+    background-color: aqua;
+}
+.row{
+    width: 1200px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-start;
+}
+h1{
+    background-color: rgb(182, 177, 177);
+    color: gray;
+    text-align: center;
+    margin: 0;
+}
+.item{
+    width: 350px;
+    background-color: white;
+    display: inline-block;
+}
